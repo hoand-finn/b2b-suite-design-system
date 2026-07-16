@@ -1,0 +1,2 @@
+# Button
+Classes on `.btn`: `b-pri` (blue, the single web action color), `b-sec` (outline), `b-gho`, `b-ond` (white fill for dark bands), `b-pur` (purple — marketing/logo-adjacent only). Radius 8px. Blue CTA is identical on light & dark. One filled action per band.

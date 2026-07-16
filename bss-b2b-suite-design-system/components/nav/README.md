@@ -1,0 +1,2 @@
+# Nav
+72px sticky. Light (`--nav-bg` white) or dark (navy) to match the hero. Logo left; links center/left; right = ghost 'Log in' + blue 'Start free trial'. Never mix light-nav with a dark band in one viewport. Use assets/logo/ for the real mark (dark-bg variant is a self-contained navy app-icon).

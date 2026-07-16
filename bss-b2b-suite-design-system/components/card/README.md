@@ -1,0 +1,2 @@
+# Card
+Variants: feature/blog (`.card` + `.lab-blog`), customer-story (`.lab-story`), use-case (`.lab-use`), cta (`.card-cta`, navy), product-UI mock (`.mock`, radius 24 + e3/glow), promo/price-callout dark (`.promo`), icon-stat (`.istat`). Base card = radius 12, 1px hairline, shadow e1.

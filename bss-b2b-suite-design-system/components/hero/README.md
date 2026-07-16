@@ -1,0 +1,2 @@
+# Hero
+Light (S2) or dark cinematic (S3). Eyebrow (Space Mono) -> H1 (navy on light / white on dark) -> body-lg -> blue primary + secondary. Pair with a framed product-UI mockup (`.mock`, radius 24 + e3/glow).

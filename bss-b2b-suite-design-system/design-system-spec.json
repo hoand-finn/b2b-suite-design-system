@@ -1,0 +1,130 @@
+{
+  "name": "BSS B2B Suite Design System",
+  "version": "1.0",
+  "description": "Point Claude Design onboarding at this repo. Navy #163878 is the anchor; blue #2F5FD9 is the single web action color; purple #784BE2 leads only on marketing/logo assets. WCAG AA checked.",
+  "tokens": "tokens/design-tokens.json",
+  "css": "styles/tokens.css",
+  "fonts": {
+    "display": "Plus Jakarta Sans",
+    "body": "Inter",
+    "mono": "Space Mono",
+    "source": "Google Fonts",
+    "weights": {
+      "Plus Jakarta Sans": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "Inter": [
+        400,
+        500,
+        600
+      ],
+      "Space Mono": [
+        400,
+        700
+      ]
+    }
+  },
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "themeAttribute": "data-theme",
+  "anchorColor": "#163878",
+  "rules": {
+    "accentBySurface": {
+      "website-ui": "blue-led (CTA/links/focus = #2F5FD9)",
+      "marketing-logo-adjacent": "purple-led (#784BE2 / purple-glow #A78BFA on dark)",
+      "always": "one filled action color per surface"
+    },
+    "headingColor": {
+      "h1": "navy #163878",
+      "h2": "situational",
+      "h3-h6": "near-black #182231",
+      "dark": "white"
+    },
+    "spacing": "4px grid",
+    "container": "1200px",
+    "sectionPadding": "96/64/48"
+  },
+  "components": [
+    {
+      "name": "button",
+      "path": "components/button",
+      "variants": [
+        "primary",
+        "secondary",
+        "ghost",
+        "on-dark",
+        "purple"
+      ]
+    },
+    {
+      "name": "card",
+      "path": "components/card",
+      "variants": [
+        "feature",
+        "blog",
+        "customer-story",
+        "use-case",
+        "cta",
+        "product-ui",
+        "promo",
+        "icon-stat",
+        "pricing",
+        "pricing-featured",
+        "testimonial"
+      ]
+    },
+    {
+      "name": "badge",
+      "path": "components/badge",
+      "variants": [
+        "badge",
+        "badge-purple",
+        "status",
+        "chip"
+      ]
+    },
+    {
+      "name": "stat",
+      "path": "components/stat",
+      "variants": [
+        "icon-stat",
+        "stat-callout",
+        "inline"
+      ]
+    },
+    {
+      "name": "hero",
+      "path": "components/hero",
+      "variants": [
+        "light",
+        "dark-cinematic"
+      ]
+    },
+    {
+      "name": "nav",
+      "path": "components/nav",
+      "variants": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "footer",
+      "path": "components/footer"
+    }
+  ],
+  "sections": "docs/section-library.md",
+  "styleGuide": "docs/DESIGN.md",
+  "preview": "docs/bss-design-system.html",
+  "prompts": "docs/claude-design-prompts.md",
+  "logo": {
+    "dark": "assets/logo/B2B_suite_logo_dark.svg",
+    "light": "assets/logo/B2B_suite_logo_light.svg"
+  }
+}

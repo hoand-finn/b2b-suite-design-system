@@ -1,0 +1,2 @@
+# Section library (Elementor band recipes)
+See docs/DESIGN.md > Section Library for the full S1-S15 + S14b list and page recipes (home / product / use-case / case-study). Page prompts for Claude Design are in docs/claude-design-prompts.md.
